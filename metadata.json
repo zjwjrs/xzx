@@ -1,0 +1,6 @@
+{
+  "name": "陈静琳的每日体重记录",
+  "description": "专为陈静琳设计的每日体重追踪与管理应用，提供优雅的日期宫格总览与体重趋势管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
